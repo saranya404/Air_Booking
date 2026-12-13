@@ -69,8 +69,7 @@ airbooking/
 ### 1. Clone
 
 ```bash
-git clone <your-repo-url>
-cd airbooking
+git clone https://github.com/saranya404/Air_Booking.git
 ```
 
 ### 2. Backend
@@ -92,7 +91,6 @@ Create `backend/.env` by copying `backend/.env.example` and adjusting the values
 
 ```bash
 python manage.py migrate
-python manage.py seed_demo      # creates demo users and sample flights (safe to run twice)
 python manage.py runserver
 ```
 
@@ -172,9 +170,9 @@ Created by `python manage.py seed_demo` (for local testing only):
 
 | Role | Email | Password | Notes |
 |---|---|---|---|
-| Admin | `admin@airbooking.test` | `Admin@12345` | Opens the admin dashboard |
-| User | `user@airbooking.test` | `User@12345` | Approved, can search and book |
-| Pending user | `pending@airbooking.test` | `Pending@12345` | Cannot log in until an admin approves them |
+| Admin | `saranyaraju286@gmail.com` | `Admin@12345` | Opens the admin dashboard |
+| User | `saruzz286@gmail.com` | `Saru@123` | Approved, can search and book |
+| Pending user | `anuuz@gmail.com` | `anu@123456` | Cannot log in until an admin approves them |
 
 The seed command also creates sample flights for the next 7 days (fictional schedules and prices).
 
@@ -350,7 +348,7 @@ demo flights will show the admin-managed status with a "no live data" note. This
 
 
 ### 3. Flight Search
-![Flight Search](screenshots/flight_serach.png)
+![Flight Search](screenshots/flight_search.png)
 
 ### 4. Flight Details
 ![Flight Details](screenshots/flight_details.png)
