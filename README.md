@@ -350,7 +350,7 @@ demo flights will show the admin-managed status with a "no live data" note. This
 
 
 ### 3. Flight Search
-![Flight Search](screenshots/flight_serach.png.png)
+![Flight Search](screenshots/flight_serach.png)
 
 ### 4. Flight Details
 ![Flight Details](screenshots/flight_details.png)
