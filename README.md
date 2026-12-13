@@ -343,35 +343,30 @@ demo flights will show the admin-managed status with a "no live data" note. This
 ## Screenshots
 
 ### 1. User Registration
-![User Registration](screenshots/Screenshot 2026-12-13 161525.png)
+![User Registration](screenshots/userregistration.png)
 
 ### 2. User Login
-![User Login](screenshots/Screenshot 2026-12-13 161531.png)
+![User Login](screenshots/userlogin.png)
 
-### 3. User Dashboard
-![User Dashboard](screenshots/Screenshot 2026-12-13 161953.png)
 
-### 4. Flight Search
+### 3. Flight Search
 ![Flight Search](screenshots/Screenshot 2026-12-13 161953.png)
 
-### 5. Flight Details
+### 4. Flight Details
 ![Flight Details](screenshots/Screenshot 2026-12-13 162107.png)
 
-### 6. Booking Confirmation
-![Booking Confirmation](screenshots/Screenshot 2026-12-13 162114.png)
+### 4. Booking Confirmation
+![Booking Confirmation](screenshots/booking_conform.png)
 
-### 7. My Trips
-![My Trips](screenshots/Screenshot 2026-12-13 162144.png)
+### 6. My Trips
+![My Trips](screenshots/mytrips.png)
 
-### 8. Admin Dashboard
-![Admin Dashboard](screenshots/Screenshot 2026-12-13 161733.png)
+### 7. Admin Dashboard
+![Admin Dashboard](screenshots/dashboard_overview.png)
 
-### 9. User Approval Management
-![User Approval Management](screenshots/Screenshot 2026-12-13 161836.png)
+### 8. User Approval Management
+![User Approval Management](screenshots/user_approve.png)
 
-### 10. Flight Management
-![Flight Management](screenshots/Screenshot 2026-12-13 161905.png)
+### 9. Add Flight
 
-### 11. Add Flight
-
-![Add a flight](Screenshot 2026-12-13 161858.png)
+![Add a flight](screenshots/add_flight.png)
