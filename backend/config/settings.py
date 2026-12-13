@@ -128,11 +128,6 @@ STATIC_URL = 'static/'
 # Email
 # https://docs.djangoproject.com/en/6.1/topics/email/#topic-email-configuration
 
-MAILERS = {
-    'default': {
-        'BACKEND': 'django.core.mail.backends.console.EmailBackend',
-    },
-}
 
 import os
 from datetime import timedelta
@@ -168,11 +163,19 @@ CELERY_BROKER_URL = os.getenv("CELERY_BROKER_URL", "redis://localhost:6379/0")
 
 MAILERS = {
     "default": {
-        "BACKEND": "django.core.mail.backends.console.EmailBackend",
-    }
+        "BACKEND": "django.core.mail.backends.smtp.EmailBackend",
+        "OPTIONS": {
+            "host": "smtp.gmail.com",
+            "port": 587,
+            "username": os.getenv("EMAIL_HOST_USER"),
+            "password": os.getenv("EMAIL_HOST_PASSWORD"),
+            "use_tls": True,
+        },
+    },
 }
 
-DEFAULT_FROM_EMAIL = "AirBooking <noreply@airbooking.local>"
+DEFAULT_FROM_EMAIL = os.getenv("EMAIL_HOST_USER")
+
 FRONTEND_URL = os.getenv("FRONTEND_URL", "http://localhost:5173")
 
 TIME_ZONE = "Asia/Kolkata"
