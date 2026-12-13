@@ -350,10 +350,10 @@ demo flights will show the admin-managed status with a "no live data" note. This
 
 
 ### 3. Flight Search
-![Flight Search](screenshots/Screenshot 2026-12-13 161953.png)
+![Flight Search](screenshots/flight_serach.png.png)
 
 ### 4. Flight Details
-![Flight Details](screenshots/Screenshot 2026-12-13 162107.png)
+![Flight Details](screenshots/flight_details.png)
 
 ### 4. Booking Confirmation
 ![Booking Confirmation](screenshots/booking_conform.png)
@@ -361,12 +361,15 @@ demo flights will show the admin-managed status with a "no live data" note. This
 ### 6. My Trips
 ![My Trips](screenshots/mytrips.png)
 
-### 7. Admin Dashboard
+### 7. Flight Payment
+![Flight Payment](screenshots/flight_payment.png)
+
+### 8. Admin Dashboard
 ![Admin Dashboard](screenshots/dashboard_overview.png)
 
-### 8. User Approval Management
+### 9. User Approval Management
 ![User Approval Management](screenshots/user_approve.png)
 
-### 9. Add Flight
+### 10. Add Flight
 
 ![Add a flight](screenshots/add_flight.png)
