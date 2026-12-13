@@ -116,15 +116,18 @@ celery -A config worker --loglevel=info --pool=solo
 celery -A config worker --loglevel=info
 ```
 
-In development emails use Django's console backend, so the activation email is **printed in the
-Celery worker terminal** (not in the `runserver` terminal) when an admin approves a user.
+In development, activation emails are sent using the email backend configured in `backend/config/settings.py`.
+
+If Gmail SMTP is configured, the activation email is sent to the user's email address. Check the recipient's Inbox and Spam folders.
+
+If the console email backend is configured instead, the email content is printed in the Celery worker terminal.
 
 If Redis is not running, approvals still succeed. The API response then contains
 `"email_queued": false` and the admin dashboard shows a warning.
 
 ### 4. Frontend
 
-```bash
+```basha
 cd frontend
 npm install
 ```
@@ -150,8 +153,10 @@ Open `http://localhost:5173`.
 | `DEBUG` | no (default `False`) | `True` | Use `True` for local development |
 | `CELERY_BROKER_URL` | no | `redis://localhost:6379/0` | Celery broker (Redis) |
 | `FRONTEND_URL` | no | `http://localhost:5173` | Used for the login link in the activation email |
-| `EMAIL_BACKEND` | no | `django.core.mail.backends.console.EmailBackend` | Default prints emails to the console. Set an SMTP backend (and its settings) for real email |
+| `EMAIL_HOST_USER` | no | `your-gmail@gmail.com` | Gmail address used for SMTP email delivery |
+| `EMAIL_HOST_PASSWORD` | no | `your-gmail-app-password` | Gmail App Password used for SMTP authentication |
 | `AIRLABS_API_KEY` | no | `your-key` | Enables live flight tracking. Without it, the live panel says tracking is not configured |
+
 
 **`frontend/.env`**
 
@@ -322,7 +327,7 @@ demo flights will show the admin-managed status with a "no live data" note. This
 - **Payment:** simulated. The payment form validates the format only and never sends card details anywhere.
 - **"Real-time" status:** the frontend polls roughly once a minute (paused while the tab is hidden). WebSockets or Server-Sent Events would be the production approach.
 - **Pagination:** list endpoints are not paginated. That is acceptable for the data size here, but a real deployment would paginate.
-- **Emails:** the console backend is used in development. Real delivery only needs an SMTP `EMAIL_BACKEND` and credentials in `.env`.
+- **Emails:** Account activation emails are sent asynchronously using Celery and Redis. Gmail SMTP can be configured through Django's MAILERS setting using EMAIL_HOST_USER and EMAIL_HOST_PASSWORD in backend/.env. Never commit email credentials to Git. `.env`.
 
 ---
 
