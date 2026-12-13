@@ -30,7 +30,7 @@ export default function Navbar() {
         ) : (
           <nav className="flex items-center gap-4 text-sm font-medium">
             <Link to="/login" className="text-slate-600 hover:text-slate-900">Log in</Link>
-            <Link to="/register" className="text-blue-600 hover:text-blue-700">Register</Link>
+            <Link to="/register" className="text-slate-600 hover:text-slate-900">Register</Link>
           </nav>
         )}
         {!user?.is_admin && (
